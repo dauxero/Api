@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ApiMuebles.API/ApiMuebles.API.csproj" />
+  <Project Path="ApiMuebles.Application/ApiMuebles.Application.csproj" />
+  <Project Path="ApiMuebles.Domain/ApiMuebles.Domain.csproj" />
+</Solution>
