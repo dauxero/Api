@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using ApiMuebles.Application.Dtos;
-using ApiMuebles.Application.Services;
+using ApiMuebles.Application.Interfaces;
 using System.Threading.Tasks;
 
 namespace ApiMuebles.API.Controllers
@@ -9,9 +9,9 @@ namespace ApiMuebles.API.Controllers
     [Route("api/[controller]")]
     public class FurnitureController : ControllerBase
     {
-        private readonly FurnitureService _furnitureService;
+        private readonly IFurnitureService _furnitureService;
 
-        public FurnitureController(FurnitureService furnitureService)
+        public FurnitureController(IFurnitureService furnitureService)
         {
             _furnitureService = furnitureService;
         }

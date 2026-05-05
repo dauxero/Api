@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ApiMuebles.Application.Services
 {
-    public class FurnitureService
+    public class FurnitureService : IFurnitureService
     {
         private readonly IFurnitureRepository _repository;
 

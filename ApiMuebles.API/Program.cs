@@ -9,7 +9,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.AddScoped<IFurnitureRepository, InMemoryFurnitureRepository>();
-builder.Services.AddScoped<FurnitureService>();
+builder.Services.AddScoped<IFurnitureService, FurnitureService>();
 
 var app = builder.Build();
 

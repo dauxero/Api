@@ -20,3 +20,4 @@ C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Domain\obj\Debug\net10.0\A
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Domain\obj\Debug\net10.0\refint\ApiMuebles.Domain.dll
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Domain\obj\Debug\net10.0\ApiMuebles.Domain.pdb
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Domain\obj\Debug\net10.0\ref\ApiMuebles.Domain.dll
+C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Domain\obj\Debug\net10.0\ApiMuebles.Domain.sourcelink.json

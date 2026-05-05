@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiMuebles.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ea0162bddac30c47cedb5f6ce6544def53aa32c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiMuebles.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiMuebles.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

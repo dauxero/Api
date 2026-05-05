@@ -58,7 +58,9 @@ Dtos/
  CreateFurnitureDto.cs
  FurnitureDto.cs
  UpdateFurnitureDto.cs
-Interfaces/IFurnitureRepository.cs
+Interfaces/
+ IFurnitureRepository.cs
+ IFurnitureService.cs
 obj/Debug/net10.0/
  .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
  ApiMuebles.Application.AssemblyInfo.cs

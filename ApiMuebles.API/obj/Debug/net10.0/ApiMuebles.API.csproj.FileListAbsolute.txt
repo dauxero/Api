@@ -78,3 +78,4 @@ C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.API\obj\Debug\net10.0\refi
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.API\obj\Debug\net10.0\ApiMuebles.API.pdb
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.API\obj\Debug\net10.0\ApiMuebles.API.genruntimeconfig.cache
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.API\obj\Debug\net10.0\ref\ApiMuebles.API.dll
+C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.API\obj\Debug\net10.0\ApiMuebles.API.sourcelink.json

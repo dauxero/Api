@@ -28,3 +28,4 @@ C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Application\obj\Debug\net1
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Application\obj\Debug\net10.0\refint\ApiMuebles.Application.dll
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Application\obj\Debug\net10.0\ApiMuebles.Application.pdb
 C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Application\obj\Debug\net10.0\ref\ApiMuebles.Application.dll
+C:\Users\genis\OneDrive\Desktop\apimuebles\ApiMuebles.Application\obj\Debug\net10.0\ApiMuebles.Application.sourcelink.json
